@@ -17,9 +17,7 @@
 - [Installation](https://esselfe.github.io/lunar-web/docs/installation/): Installing Lunar Linux on your system
   - [System Requirements](https://esselfe.github.io/lunar-web/docs/installation/requirements/): Hardware and software requirements for installing Lunar Linux
   - [Installation Guide](https://esselfe.github.io/lunar-web/docs/installation/installation-guide/): Step-by-step guide to installing Lunar Linux from the daily ISO
-  - [Complete Installation Guide (1.6.5)](https://esselfe.github.io/lunar-web/docs/installation/complete-install-guide/): Comprehensive step-by-step guide for installing Lunar Linux 1.6.5 from ISO
   - [Desktop Environments](https://esselfe.github.io/lunar-web/docs/installation/desktop-environments/): Installing and configuring desktop environments and window managers on Lunar Linux
-  - [XOrg 7 Setup Guide](https://esselfe.github.io/lunar-web/docs/installation/xorg-setup/): Installing and configuring XOrg 7.x on Lunar Linux
   - [Advanced Installation Methods](https://esselfe.github.io/lunar-web/docs/installation/advanced/): Alternative and advanced installation techniques for Lunar Linux
     - [Installing Without a CD Drive](https://esselfe.github.io/lunar-web/docs/installation/advanced/no-cd-installation/): Alternative methods for installing Lunar Linux without using a CD-ROM drive
     - [Installing Without Network Access](https://esselfe.github.io/lunar-web/docs/installation/advanced/no-network-installation/): How to install and update Lunar Linux without a fast or available network connection
@@ -27,6 +25,8 @@
     - [Kernel Command Line Parameters](https://esselfe.github.io/lunar-web/docs/installation/advanced/kernel-parameters/): Configuring device node handling via bootloader kernel parameters
   - [Archived Installation Guides](https://esselfe.github.io/lunar-web/docs/installation/archive/): Historical installation documentation for older Lunar Linux versions
     - [Lunar Linux Installation Guide (Version 1.5.0)](https://esselfe.github.io/lunar-web/docs/installation/archive/installation-1.5.0/): Historical installation guide for Lunar Linux 1.5.0 ISO (Archived)
+    - [Lunar Linux Installation Guide (Version 1.6.5)](https://esselfe.github.io/lunar-web/docs/installation/archive/installation-1.6.5/): Historical installation guide for the Lunar Linux 1.6.5 ISO (Archived)
+    - [XOrg 7 Setup Guide (2006)](https://esselfe.github.io/lunar-web/docs/installation/archive/xorg7-setup/): The 2006 guide to moving Lunar Linux to the modular XOrg 7 (Archived)
 - [Package Management](https://esselfe.github.io/lunar-web/docs/package-management/): Managing packages with Lunar's source-based package management system
   - [Lin Basics](https://esselfe.github.io/lunar-web/docs/package-management/lin-basics/): The everyday commands for installing, finding, updating and removing software on Lunar
   - [Moonbase](https://esselfe.github.io/lunar-web/docs/package-management/moonbase/): Understanding Lunar Linux's package repository structure and organization
