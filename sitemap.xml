@@ -1984,7 +1984,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/clang/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/clasp/</loc>
@@ -2860,7 +2860,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/doxygen/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/dpkg/</loc>
@@ -3013,6 +3013,10 @@
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/editres/</loc>
     <lastmod>2026-04-26</lastmod>
+  </url>
+  <url>
+    <loc>https://esselfe.github.io/lunar-web/modules/edk2-ovmf/</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/efibootmgr/</loc>
@@ -4708,7 +4712,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/gnutls/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/go/</loc>
@@ -5845,6 +5849,14 @@
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/jbigkit/</loc>
     <lastmod>2016-04-30</lastmod>
+  </url>
+  <url>
+    <loc>https://esselfe.github.io/lunar-web/modules/jdk21-openjdk/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://esselfe.github.io/lunar-web/modules/jdk25-openjdk/</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/jemalloc/</loc>
@@ -8044,7 +8056,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libosinfo/</loc>
-    <lastmod>2025-06-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libostree/</loc>
@@ -8496,7 +8508,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libvirt-python/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libvirt-python2/</loc>
@@ -8932,7 +8944,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/lld/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/lldb/</loc>
@@ -8944,7 +8956,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/llvm/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/lm_sensors/</loc>
@@ -10816,11 +10828,11 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/osinfo-db/</loc>
-    <lastmod>2025-12-15</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/osinfo-db-tools/</loc>
-    <lastmod>2024-11-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/ounit/</loc>
@@ -10904,7 +10916,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/pango/</loc>
-    <lastmod>2026-08-06</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/Pango-Perl/</loc>
@@ -12052,7 +12064,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/python-markdown/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/python-markupsafe/</loc>
@@ -14308,7 +14320,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/spice-protocol/</loc>
-    <lastmod>2025-05-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/Spiffy/</loc>
@@ -15572,11 +15584,11 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/virt-manager/</loc>
-    <lastmod>2023-03-24</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/virt-viewer/</loc>
-    <lastmod>2023-03-24</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/VirtualBox/</loc>
