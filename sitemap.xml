@@ -2172,7 +2172,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/conky/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/conky-manager/</loc>
@@ -5384,7 +5384,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/hwdata/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/hwloc/</loc>
@@ -7100,7 +7100,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libcbor/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libccd/</loc>
@@ -7280,7 +7280,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libdwarf/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libdynamite/</loc>
@@ -8096,7 +8096,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libphonenumber/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libpipeline/</loc>
@@ -8348,7 +8348,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libtasn1/</loc>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libtatsu/</loc>
@@ -8892,7 +8892,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/linux-lts/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/Linux-PAM/</loc>
@@ -9100,7 +9100,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/lunar-cloud-init/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/lunar-init/</loc>
@@ -13020,7 +13020,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/qpdf/</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/qqc2-breeze-style/</loc>
@@ -15792,7 +15792,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/wildmidi/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/wine/</loc>
@@ -17008,7 +17008,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/xurls/</loc>
-    <lastmod>2025-01-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/xvidcap/</loc>
@@ -17099,6 +17099,10 @@
     <lastmod>2026-09-03</lastmod>
   </url>
   <url>
+    <loc>https://esselfe.github.io/lunar-web/modules/yawl/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
     <loc>https://esselfe.github.io/lunar-web/modules/yaz/</loc>
     <lastmod>2026-06-21</lastmod>
   </url>
@@ -17132,7 +17136,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/yt-dlp/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/ytmusicapi/</loc>
