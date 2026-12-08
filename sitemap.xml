@@ -1372,7 +1372,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/bctoolbox/</loc>
-    <lastmod>2026-05-19</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/bcunit/</loc>
@@ -1676,7 +1676,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/bzrtp/</loc>
-    <lastmod>2026-02-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/c-ares/</loc>
@@ -2048,7 +2048,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/clojure/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/clojurescript/</loc>
@@ -2760,7 +2760,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/dmraid/</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/dnsmasq/</loc>
@@ -4888,7 +4888,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/graphviz/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/grep/</loc>
@@ -5300,7 +5300,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/hplip/</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/hspell/</loc>
@@ -5548,7 +5548,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/Image-ExifTool/</loc>
-    <lastmod>2026-06-08</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/Image-Size/</loc>
@@ -7568,7 +7568,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libgtop/</loc>
-    <lastmod>2024-02-17</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libgudev/</loc>
@@ -7596,7 +7596,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libical/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libICE/</loc>
@@ -8464,7 +8464,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libusbmuxd/</loc>
-    <lastmod>2020-06-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libutempter/</loc>
@@ -8500,7 +8500,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libvirt/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/libvirt-glib/</loc>
@@ -8956,7 +8956,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/llvm/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/lm_sensors/</loc>
@@ -9472,7 +9472,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/mercurial/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/mergeant/</loc>
@@ -9812,7 +9812,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/mpg123/</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/mpir/</loc>
@@ -10380,7 +10380,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/nvme-cli/</loc>
-    <lastmod>2025-12-12</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/oath-toolkit/</loc>
@@ -10816,7 +10816,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/ortp/</loc>
-    <lastmod>2026-01-10</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/os-prober/</loc>
@@ -11288,7 +11288,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/plasma-login-manager/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/plasma-nm/</loc>
@@ -11416,7 +11416,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/poppler/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/poppler-data/</loc>
@@ -11976,7 +11976,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/python-idna/</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/python-ifaddr/</loc>
@@ -12296,7 +12296,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/python-pygit2/</loc>
-    <lastmod>2026-03-29</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/python-pygments/</loc>
@@ -12412,7 +12412,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/python-regex/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/python-reportlab/</loc>
@@ -12640,7 +12640,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/python-zstandard/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/python2/</loc>
@@ -14076,7 +14076,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/slirp4netns/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/slock/</loc>
@@ -14420,7 +14420,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/starship/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/startup-notification/</loc>
@@ -15836,7 +15836,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/wireshark/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/wl-clipboard/</loc>
@@ -16576,7 +16576,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/xfce4-screenshooter/</loc>
-    <lastmod>2026-08-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/xfce4-sensors-plugin/</loc>
@@ -17264,7 +17264,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/zxing-cpp/</loc>
-    <lastmod>2025-06-12</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/zynaddsubfx/</loc>
