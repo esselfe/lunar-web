@@ -1260,7 +1260,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/avogadro/</loc>
-    <lastmod>2026-05-09</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/avogadro-molecules/</loc>
@@ -3291,8 +3291,16 @@
     <lastmod>2020-12-13</lastmod>
   </url>
   <url>
+    <loc>https://esselfe.github.io/lunar-web/modules/ExtUtils-Config/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://esselfe.github.io/lunar-web/modules/ExtUtils-Depends/</loc>
     <lastmod>2025-09-28</lastmod>
+  </url>
+  <url>
+    <loc>https://esselfe.github.io/lunar-web/modules/ExtUtils-Helpers/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/ExtUtils-PkgConfig/</loc>
@@ -5344,7 +5352,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/HTTP-Daemon/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/HTTP-Date/</loc>
@@ -10116,7 +10124,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/Net-SSLeay/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/net-tools/</loc>
@@ -14368,7 +14376,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/sqlite/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/squashfs/</loc>
@@ -14476,7 +14484,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/stress-ng/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/strongswan/</loc>
