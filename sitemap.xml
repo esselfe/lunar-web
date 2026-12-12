@@ -1923,10 +1923,6 @@
     <lastmod>2021-02-08</lastmod>
   </url>
   <url>
-    <loc>https://esselfe.github.io/lunar-web/modules/chkconfig/</loc>
-    <lastmod>2018-12-16</lastmod>
-  </url>
-  <url>
     <loc>https://esselfe.github.io/lunar-web/modules/chmlib/</loc>
     <lastmod>2024-09-20</lastmod>
   </url>
@@ -4012,7 +4008,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/game-music-emu/</loc>
-    <lastmod>2025-10-18</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/gamin/</loc>
@@ -4972,7 +4968,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/gst-plugins-bad/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/gst-plugins-base/</loc>
@@ -9123,10 +9119,6 @@
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://esselfe.github.io/lunar-web/modules/lunar-init/</loc>
-    <lastmod>2019-08-15</lastmod>
-  </url>
-  <url>
     <loc>https://esselfe.github.io/lunar-web/modules/lunar-tools/</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
@@ -10128,7 +10120,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/net-tools/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/Net-UPnP/</loc>
@@ -16720,7 +16712,7 @@
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/xinetd/</loc>
-    <lastmod>2022-08-19</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://esselfe.github.io/lunar-web/modules/xinit/</loc>
